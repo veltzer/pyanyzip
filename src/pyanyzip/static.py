@@ -1,4 +1,5 @@
-""" version which can be consumed from within the module """
+"""version which can be consumed from within the module"""
+
 VERSION_STR = "0.0.24"
 DESCRIPTION = "pyanyzip is a module to help with dealing with compressed files transparently"
 APP_NAME = "pyanyzip"

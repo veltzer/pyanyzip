@@ -33,8 +33,7 @@ def _get_type(name: str, method: str):
     raise ValueError("method not supported")
 
 
-def openzip(name: str, mode: str, method: str = "suffix", zip_type: str | None = None,
-            newline: str | None = None):
+def openzip(name: str, mode: str, method: str = "suffix", zip_type: str | None = None, newline: str | None = None):
     assert method in methods
     if zip_type is None:
         zip_type = _get_type(name, method)
